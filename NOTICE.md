@@ -1,6 +1,8 @@
-# Фитс ИИ Бот · Telegram Mini App
+# fitsaibot · Telegram Mini App
 
 Портфолио-демо. «Седьмой зал» — вымышленный клуб. Расписание, профили тренеров, абонемент, штрихкод и оплата демонстрационные. Приложение выполняет операции в памяти текущей вкладки. Имя из профиля Telegram отображается локально.
+
+Демо-чату доступна локальная база знаний клуба. Сообщения обрабатываются в браузере.
 
 - Основа интерфейса — [PulseFit Hero · Dhileep Kumar GM](https://21st.dev/@dhileepkumargm/components/pulse-fit-hero), получен через 21st MCP, результат № 8756.
 - [Inter](https://github.com/rsms/inter) · SIL Open Font License 1.1.
