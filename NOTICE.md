@@ -5,4 +5,5 @@
 - Основа интерфейса — [PulseFit Hero · Dhileep Kumar GM](https://21st.dev/@dhileepkumargm/components/pulse-fit-hero), получен через 21st MCP, результат № 8756.
 - [Inter](https://github.com/rsms/inter) · SIL Open Font License 1.1.
 - [JsBarcode](https://github.com/lindell/JsBarcode) · MIT.
-- Изображения йоги, бокса, функциональной и силовой тренировок созданы ImageGen для демо. Они иллюстрируют виды занятий.
+- Обложки занятий и иллюстрация к разделу о клубе — [Pexels](https://www.pexels.com/license/). [Йога](https://www.pexels.com/photo/3822095/), [бокс](https://www.pexels.com/photo/4574138/), [кроссфит](https://www.pexels.com/photo/18986400/), [силовая тренировка](https://www.pexels.com/photo/28731770/), [зумба](https://www.pexels.com/photo/8957646/), [пилатес](https://www.pexels.com/photo/35341642/), [стретчинг](https://www.pexels.com/photo/6339322/), [тренажёрный зал](https://www.pexels.com/photo/29149073/).
+- Портреты наставников созданы в ImageGen для вымышленных демо-профилей. Они не изображают тренеров исходного клуба.
