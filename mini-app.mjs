@@ -11,7 +11,11 @@ const screens = {
     days: ['Заморозка абонемента', 'Проверьте срок'],
     confirmFreeze: ['Мой абонемент', 'Запрос на заморозку'],
     schedule: ['Личный кабинет', 'Расписание'],
-    class: ['Расписание', 'Запись на тренировку'],
+    class: ['Расписание', 'Тренировка'],
+    book: ['Расписание', 'Запись на тренировку'],
+    bookings: ['Личный кабинет', 'Мои записи'],
+    trainers: ['Команда клуба', 'Тренеры'],
+    trainer: ['Тренеры', 'Направление'],
     renew: ['Мой абонемент', 'Продление'],
     confirmRenew: ['Мой абонемент', 'Запрос на продление'],
     contact: ['Поддержка', 'Контакты и обратная связь'],
@@ -20,7 +24,7 @@ const screens = {
 };
 const fallbacks = {
     days: 'freeze', confirmFreeze: 'pass', confirmRenew: 'pass',
-    class: 'schedule', staff: 'contact',
+    class: 'schedule', book: 'bookings', bookings: 'member', trainer: 'trainers', staff: 'contact',
 };
 const demo = createDemo();
 const telegram = window.Telegram?.WebApp;
@@ -39,8 +43,9 @@ function typography(text) {
 
 function show(action, moveFocus = true) {
     const key = action.split(':')[0];
-    const [label, title] = screens[key] ?? screens.start;
+    const [label, defaultTitle] = screens[key] ?? screens.start;
     const view = demo('current-visitor', action);
+    const title = view.title ?? defaultTitle;
     backTarget = fallbacks[key] ?? (current === 'start' || key === 'start' ? 'start' : current);
     current = key;
     panel.dataset.page = key;
